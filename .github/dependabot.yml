@@ -4,7 +4,23 @@ updates:
     directory: /api
     schedule:
       interval: weekly
+    groups:
+      api-pip:
+        patterns:
+          - "*"
+  - package-ecosystem: pip
+    directory: /overlay
+    schedule:
+      interval: weekly
+    groups:
+      overlay-pip:
+        patterns:
+          - "*"
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+    groups:
+      github-actions:
+        patterns:
+          - "*"
